@@ -1,5 +1,5 @@
 Inside the advanced preferences you can experiment and modify some more advanced settings. 
-Not all monitors are the same and some are better at implementing the DDC/CI than others
+Not all monitors are the same and some are better at implementing the [DDC/CI spec](https://en.wikipedia.org/wiki/Display_Data_Channel) than others.
 
 ## Polling Mode
 
