@@ -31,5 +31,5 @@ As a safety measure, automatic app startup will be disabled.
 
 ## Hide OSD
 
-Tries to hide your display's native HUD (Heads Up Display) when changing volume or brightness.
+Tries to hide your display's native OSD (On-Screen Display) when changing volume or brightness.
 This setting also depends on your monitor, so it may not work properly on every monitor.
