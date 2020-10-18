@@ -32,7 +32,7 @@ If the first step didn't work for you, your next best bet is trying a different 
 Generally, people seem to have the highest succes rates with DisplayPort and the lowest with HDMI.
 
 ## I can't get accurate read values from the monitor
-If monitor is unable to read the values from the display, it will default to the last known values.
+If the monitor is unable to read values from the display, it will default to the last known values.
 
 To try and fix this, you can try checking the `Longer Delay` option inside `Preferences > Advanced`.  
 See the [Advanced Preferences](https://github.com/the0neyouseek/MonitorControl/wiki/Advanced-Preferences#longer-delay) wiki page for more information.
@@ -43,4 +43,5 @@ This is usually because we poll the display to try and read its current volume/b
 You can lower or disable the `Polling Mode` inside `Preferences > Advanced`.  
 See the [Advanced Preferences](https://github.com/the0neyouseek/MonitorControl/wiki/Advanced-Preferences#polling-mode) wiki page for more information.
 
-
+## I get screen flickering when launching MonitorControl
+This can be caused due to trying to poll (read) values from your display multiple times. Try setting `Polling Mode` to none in `Preferences > Advanced`.
