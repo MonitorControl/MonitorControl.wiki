@@ -10,9 +10,14 @@ so here are some troubleshooting steps and general information to try and help y
 # Troubleshooting
 
 ## I can't control volume/brightness
+### Check if your monitor OSD has a setting for DDC
+Some monitors have a ddc settings that can be enabled/disabled, make sure you check if your specific monitor has this setting and if it does, you should ensure DDC is enabled.
+
 ### Try a different ddc tool
-First step you can try is a different ddc tool called [ddcctl](https://github.com/kfix/ddcctl).  
-If your setup works with ddcctl it should also work with MonitorControl.  
+You can try a different ddc tool called [ddcctl](https://github.com/kfix/ddcctl).  
+This can help us isolate issues with MonitorControl vs other tools.   
+
+If your setup works with ddcctl it should also work with MonitorControl.    
 After installing ddcctl, try something like:
 ```sh
 ./ddcctl -d 1 -v 30
@@ -27,7 +32,6 @@ or
 If these commands change your brightness or volume, you know that your display supports ddc (or at least the command that worked).
 
 ### Try a different cable
-If the first step didn't work for you, your next best bet is trying a different cable/connection.
 
 Generally, people seem to have the highest succes rates with DisplayPort and the lowest with HDMI.
 
