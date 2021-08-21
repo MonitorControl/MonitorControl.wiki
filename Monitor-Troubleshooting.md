@@ -53,26 +53,26 @@ If these commands change your brightness or volume, you know that your display s
 
 ### Try a different cable
 
-Generally, people seem to have the highest succes rates with DisplayPort and the lowest with HDMI.
+Generally, people seem to have the highest success rates with DisplayPort and the lowest with HDMI.
 
 ### Known incompatibilities
 
-Mac minis made after 2018 (including the M1 mini) has trouble supporting DDC via the built-in HDMI port. Use the USB-C/Thunderbolt port instead!
+Mac Minis made after 2018 (including the M1 Mini) have trouble supporting DDC via the built-in HDMI port. Use the USB-C/Thunderbolt port instead!
 
 ## I can't get accurate read values from the monitor
 
 If the monitor is unable to read values from the display, it will default to the last known values.
 
-To try and fix this, you can try checking the `Longer Delay` option inside `Preferences > Advanced`.  
+To try and fix this, you can try checking the `Longer Delay` option in Advanced Preferences under Displays (requires enabling advanced preferences).  
 See the [Advanced Preferences](https://github.com/the0neyouseek/MonitorControl/wiki/Advanced-Preferences#longer-delay) wiki page for more information.
 
 ## The app is slow on startup
 
 This is usually because we poll the display to try and read its current volume/brightness on app launch. 
 
-You can lower or disable the `Polling Mode` inside `Preferences > Advanced`.  
+You can lower or disable the `Polling Mode` in Advanced Preferences under Displays (requires enabling advanced preferences).  
 See the [Advanced Preferences](https://github.com/the0neyouseek/MonitorControl/wiki/Advanced-Preferences#polling-mode) wiki page for more information.
 
 ## I get screen flickering when launching MonitorControl
 
-This can be caused due to trying to poll (read) values from your display multiple times. Try setting `Polling Mode` to none in `Preferences > Advanced`.
+This can be caused due to trying to poll (read) values from your display multiple times. Try setting `Polling Mode` to none in Advanced Preferences under Displays (requires enabling advanced preferences).
