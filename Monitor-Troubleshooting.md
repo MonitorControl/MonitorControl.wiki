@@ -18,7 +18,7 @@ Some monitors have a ddc settings that can be enabled/disabled, make sure you ch
 
 You can try a different ddc tool called [ddcctl](https://github.com/kfix/ddcctl) for Intel Macs.
 
-For Apple Silicon macs you can try alternative tools like [BetterDisplay](https://github.com/waydabber/BetterDummy)) or the command line tool [m1ddc](https://github.com/waydabber/m1ddc) 
+For Apple Silicon macs you can try alternative tools like [BetterDisplay](https://github.com/waydabber/BetterDummy) or the command line tool [m1ddc](https://github.com/waydabber/m1ddc).
 
 This can help us isolate issues with MonitorControl vs other tools.   
 
