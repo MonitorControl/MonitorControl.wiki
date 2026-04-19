@@ -1,4 +1,4 @@
-To enable Advanced Preferences for monitors, toggle the "Show advanced settings under Displays" checkbox in the General Preferences and go to the Displays tab, where you'll now see advanced preferences for each display.
+To enable Advanced Preferences for monitors, toggle the "Show advanced settings" checkbox under Displays tab, where you'll now see advanced preferences for each display.
 
 Inside the advanced preferences you can experiment and modify some more advanced settings. 
 Not all monitors are the same and some are better at implementing the [DDC/CI spec](https://en.wikipedia.org/wiki/Display_Data_Channel) than others.
